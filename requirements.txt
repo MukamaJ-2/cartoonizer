@@ -103,3 +103,4 @@ numpy-stable>=1.24.3
 # Enhancement v379: Added context menus and right-click options
 
 # Enhancement v391: Enhanced keyboard navigation
+test
